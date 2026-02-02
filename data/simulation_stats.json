@@ -1,0 +1,35 @@
+{
+    "simulation_time": 33.684442,
+    "start_time": "2025-01-05 20:12:36",
+    "end_time": "2025-01-05 20:13:10",
+    "agents": {
+        "0": {
+            "steps": 80,
+            "knowledge_exchanges": 0,
+            "energy_pots_collected": 1,
+            "gold_collected": 50,
+            "buildings_visited": [
+                "R",
+                "T",
+                "P",
+                "R"
+            ]
+        },
+        "1": {
+            "steps": 80,
+            "knowledge_exchanges": 0,
+            "energy_pots_collected": 3,
+            "gold_collected": 40,
+            "buildings_visited": [
+                "P",
+                "R",
+                "T",
+                "T",
+                "T",
+                "T",
+                "T",
+                "R"
+            ]
+        }
+    }
+}
